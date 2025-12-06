@@ -1,0 +1,273 @@
+/* 儿童识字小报生成器 - 自定义样式 */
+
+:root {
+    --primary-color: #0d6efd;
+    --success-color: #198754;
+    --warning-color: #ffc107;
+    --danger-color: #dc3545;
+    --light-color: #f8f9fa;
+    --dark-color: #212529;
+}
+
+/* 全局样式 */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* 头部样式 */
+header {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* 卡片样式 */
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+}
+
+.card-header {
+    border-radius: 10px 10px 0 0 !important;
+    border-bottom: none;
+    font-weight: 600;
+}
+
+/* API密钥输入框样式 */
+#apiKey {
+    font-family: 'Courier New', monospace;
+}
+
+#apiKeyStatus {
+    color: var(--success-color);
+    font-weight: 500;
+}
+
+/* 场景选择按钮样式 */
+.scene-btn {
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.scene-btn:hover {
+    transform: scale(1.05);
+}
+
+.scene-btn.active {
+    background-color: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+
+/* 生成按钮样式 */
+#generateBtn {
+    border-radius: 25px;
+    padding: 12px 30px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+#generateBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(25, 135, 84, 0.3);
+}
+
+#generateBtn:disabled {
+    transform: none;
+    box-shadow: none;
+}
+
+/* 加载动画样式 */
+#loadingCard {
+    animation: fadeIn 0.5s ease-in;
+}
+
+.spinner-border {
+    width: 3rem;
+    height: 3rem;
+}
+
+/* 结果展示样式 */
+#resultCard {
+    animation: fadeIn 0.5s ease-in;
+}
+
+#resultContainer img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* 历史记录样式 */
+.history-item {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background-color: white;
+}
+
+.history-item:hover {
+    background-color: #f8f9fa;
+    border-color: var(--primary-color);
+}
+
+.history-item img {
+    width: 80px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.history-item-content {
+    flex: 1;
+}
+
+.history-item-title {
+    font-weight: 600;
+    color: var(--dark-color);
+}
+
+.history-item-meta {
+    font-size: 0.875rem;
+    color: #6c757d;
+}
+
+/* 动画效果 */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+/* 响应式调整 */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .card-body {
+        padding: 1rem;
+    }
+
+    .scene-btn {
+        font-size: 0.875rem;
+        padding: 8px 16px;
+    }
+
+    #generateBtn {
+        padding: 10px 20px;
+        font-size: 1rem;
+    }
+
+    header h1 {
+        font-size: 1.25rem;
+    }
+}
+
+/* 工具提示样式 */
+.tooltip-inner {
+    max-width: 300px;
+    text-align: left;
+}
+
+/* 特殊元素样式 */
+.alert {
+    border-radius: 8px;
+    border: none;
+}
+
+.form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+.btn {
+    border-radius: 6px;
+}
+
+.btn-sm {
+    border-radius: 4px;
+}
+
+/* 徽章样式 */
+.badge {
+    border-radius: 10px;
+    font-weight: 500;
+}
+
+/* 页脚样式 */
+footer {
+    border-top: 1px solid #e0e0e0;
+    margin-top: auto;
+}
+
+/* 错误提示样式 */
+.error-message {
+    color: var(--danger-color);
+    font-size: 0.875rem;
+    margin-top: 5px;
+    display: none;
+}
+
+/* 成功提示样式 */
+.success-message {
+    color: var(--success-color);
+    font-size: 0.875rem;
+    margin-top: 5px;
+    display: none;
+}
+
+/* 下载按钮特殊样式 */
+#downloadBtn {
+    background: linear-gradient(45deg, var(--success-color), #20c997);
+    border: none;
+    transition: all 0.3s ease;
+}
+
+#downloadBtn:hover {
+    background: linear-gradient(45deg, #157347, #198754);
+    transform: translateY(-2px);
+}
+
+/* 输入组样式 */
+.input-group-text {
+    background-color: var(--light-color);
+    border-color: #ced4da;
+}
+
+/* 进度条样式 */
+.progress {
+    height: 6px;
+    border-radius: 3px;
+}
+
+.progress-bar {
+    background: linear-gradient(90deg, var(--primary-color), #6ea8fe);
+}

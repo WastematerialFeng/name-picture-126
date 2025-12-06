@@ -1,0 +1,30 @@
+{
+  "scene": "自定义",
+  "scene_en": "custom",
+  "categories": {
+    "核心角色与设施": [
+      {"word": "主人公", "pinyin": "zhǔ rén gōng"},
+      {"word": "建筑", "pinyin": "jiàn zhù"},
+      {"word": "设施", "pinyin": "shè shī"},
+      {"word": "场所", "pinyin": "chǎng suǒ"},
+      {"word": "区域", "pinyin": "qū yù"}
+    ],
+    "常见物品/工具": [
+      {"word": "物品", "pinyin": "wù pǐn"},
+      {"word": "工具", "pinyin": "gōng jù"},
+      {"word": "设备", "pinyin": "shè bèi"},
+      {"word": "材料", "pinyin": "cái liào"},
+      {"word": "产品", "pinyin": "chǎn pǐn"},
+      {"word": "玩具", "pinyin": "wán jù"},
+      {"word": "食品", "pinyin": "shí pǐn"},
+      {"word": "装饰", "pinyin": "zhuāng shì"}
+    ],
+    "环境与装饰": [
+      {"word": "环境", "pinyin": "huán jìng"},
+      {"word": "背景", "pinyin": "bèi jǐng"},
+      {"word": "装饰", "pinyin": "zhuāng shì"},
+      {"word": "标识", "pinyin": "biāo shí"},
+      {"word": "元素", "pinyin": "yuán sù"}
+    ]
+  }
+}

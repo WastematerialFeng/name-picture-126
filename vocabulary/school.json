@@ -1,0 +1,30 @@
+{
+  "scene": "学校",
+  "scene_en": "school",
+  "categories": {
+    "核心角色与设施": [
+      {"word": "老师", "pinyin": "lǎo shī"},
+      {"word": "黑板", "pinyin": "hēi bǎn"},
+      {"word": "课桌", "pinyin": "kè zhuō"},
+      {"word": "讲台", "pinyin": "jiǎng tái"},
+      {"word": "操场", "pinyin": "cāo chǎng"}
+    ],
+    "常见物品/工具": [
+      {"word": "书包", "pinyin": "shū bāo"},
+      {"word": "铅笔", "pinyin": "qiān bǐ"},
+      {"word": "橡皮", "pinyin": "xiàng pí"},
+      {"word": "书本", "pinyin": "shū běn"},
+      {"word": "尺子", "pinyin": "chǐ zi"},
+      {"word": "地球仪", "pinyin": "dì qiú yí"},
+      {"word": "粉笔", "pinyin": "fěn bǐ"},
+      {"word": "文具盒", "pinyin": "wén jù hé"}
+    ],
+    "环境与装饰": [
+      {"word": "教室", "pinyin": "jiào shì"},
+      {"word": "走廊", "pinyin": "zǒu láng"},
+      {"word": "图书馆", "pinyin": "tú shū guǎn"},
+      {"word": "校门", "pinyin": "xiào mén"},
+      {"word": "宣传栏", "pinyin": "xuān chuán lán"}
+    ]
+  }
+}

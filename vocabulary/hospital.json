@@ -1,0 +1,30 @@
+{
+  "scene": "医院",
+  "scene_en": "hospital",
+  "categories": {
+    "核心角色与设施": [
+      {"word": "医生", "pinyin": "yī shēng"},
+      {"word": "护士", "pinyin": "hù shi"},
+      {"word": "病床", "pinyin": "bìng chuáng"},
+      {"word": "手术室", "pinyin": "shǒu shù shì"},
+      {"word": "挂号处", "pinyin": "guà hào chù"}
+    ],
+    "常见物品/工具": [
+      {"word": "听诊器", "pinyin": "tīng zhěn qì"},
+      {"word": "体温计", "pinyin": "tǐ wēn jì"},
+      {"word": "针筒", "pinyin": "zhēn tǒng"},
+      {"word": "药片", "pinyin": "yào piàn"},
+      {"word": "绷带", "pinyin": "bēng dài"},
+      {"word": "口罩", "pinyin": "kǒu zhào"},
+      {"word": "血压计", "pinyin": "xuè yā jì"},
+      {"word": "病历卡", "pinyin": "bìng lì kǎ"}
+    ],
+    "环境与装饰": [
+      {"word": "病房", "pinyin": "bìng fáng"},
+      {"word": "走廊", "pinyin": "zǒu láng"},
+      {"word": "窗户", "pinyin": "chuāng hu"},
+      {"word": "指示牌", "pinyin": "zhǐ shì pái"},
+      {"word": "候诊区", "pinyin": "hòu zhěn qū"}
+    ]
+  }
+}

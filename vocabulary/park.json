@@ -1,0 +1,30 @@
+{
+  "scene": "公园",
+  "scene_en": "park",
+  "categories": {
+    "核心角色与设施": [
+      {"word": "长椅", "pinyin": "cháng yǐ"},
+      {"word": "滑梯", "pinyin": "huá tī"},
+      {"word": "秋千", "pinyin": "qiū qiān"},
+      {"word": "喷泉", "pinyin": "pēn quán"},
+      {"word": "凉亭", "pinyin": "liáng tíng"}
+    ],
+    "常见物品/工具": [
+      {"word": "花朵", "pinyin": "huā duǒ"},
+      {"word": "小草", "pinyin": "xiǎo cǎo"},
+      {"word": "蝴蝶", "pinyin": "hú dié"},
+      {"word": "小鸟", "pinyin": "xiǎo niǎo"},
+      {"word": "气球", "pinyin": "qì qiú"},
+      {"word": "风筝", "pinyin": "fēng zhēng"},
+      {"word": "皮球", "pinyin": "pí qiú"},
+      {"word": "书本", "pinyin": "shū běn"}
+    ],
+    "环境与装饰": [
+      {"word": "小路", "pinyin": "xiǎo lù"},
+      {"word": "池塘", "pinyin": "chí táng"},
+      {"word": "假山", "pinyin": "jiǎ shān"},
+      {"word": "路灯", "pinyin": "lù dēng"},
+      {"word": "垃圾桶", "pinyin": "lā jī tǒng"}
+    ]
+  }
+}

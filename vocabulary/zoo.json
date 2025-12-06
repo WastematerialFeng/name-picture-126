@@ -1,0 +1,30 @@
+{
+  "scene": "动物园",
+  "scene_en": "zoo",
+  "categories": {
+    "核心角色与设施": [
+      {"word": "笼子", "pinyin": "lóng zi"},
+      {"word": "围栏", "pinyin": "wéi lán"},
+      {"word": "导游牌", "pinyin": "dǎo yóu pái"},
+      {"word": "喂食区", "pinyin": "wèi shí qū"},
+      {"word": "售票处", "pinyin": "shòu piào chù"}
+    ],
+    "常见物品/工具": [
+      {"word": "猴子", "pinyin": "hóu zi"},
+      {"word": "大象", "pinyin": "dà xiàng"},
+      {"word": "老虎", "pinyin": "lǎo hǔ"},
+      {"word": "熊猫", "pinyin": "xióng māo"},
+      {"word": "长颈鹿", "pinyin": "cháng jǐng lù"},
+      {"word": "企鹅", "pinyin": "qǐ é"},
+      {"word": "香蕉", "pinyin": "xiāng jiāo"},
+      {"word": "竹子", "pinyin": "zhú zi"}
+    ],
+    "环境与装饰": [
+      {"word": "假山", "pinyin": "jiǎ shān"},
+      {"word": "水池", "pinyin": "shuǐ chí"},
+      {"word": "草坪", "pinyin": "cǎo píng"},
+      {"word": "小路", "pinyin": "xiǎo lù"},
+      {"word": "休息区", "pinyin": "xiū xī qū"}
+    ]
+  }
+}

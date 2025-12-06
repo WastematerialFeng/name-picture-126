@@ -1,0 +1,30 @@
+{
+  "scene": "超市",
+  "scene_en": "supermarket",
+  "categories": {
+    "核心角色与设施": [
+      {"word": "收银员", "pinyin": "shōu yín yuán"},
+      {"word": "货架", "pinyin": "huò jià"},
+      {"word": "购物车", "pinyin": "gòu wù chē"},
+      {"word": "收银台", "pinyin": "shōu yín tái"},
+      {"word": "入口", "pinyin": "rù kǒu"}
+    ],
+    "常见物品/工具": [
+      {"word": "苹果", "pinyin": "píng guǒ"},
+      {"word": "牛奶", "pinyin": "niú nǎi"},
+      {"word": "面包", "pinyin": "miàn bāo"},
+      {"word": "香蕉", "pinyin": "xiāng jiāo"},
+      {"word": "鸡蛋", "pinyin": "jī dàn"},
+      {"word": "米饭", "pinyin": "mǐ fàn"},
+      {"word": "饼干", "pinyin": "bǐng gān"},
+      {"word": "橙汁", "pinyin": "chéng zhī"}
+    ],
+    "环境与装饰": [
+      {"word": "出口", "pinyin": "chū kǒu"},
+      {"word": "灯", "pinyin": "dēng"},
+      {"word": "墙", "pinyin": "qiáng"},
+      {"word": "价签", "pinyin": "jià qiān"},
+      {"word": "地板", "pinyin": "dì bǎn"}
+    ]
+  }
+}
